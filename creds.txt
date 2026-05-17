@@ -1,2 +1,0 @@
-username=vishnu vardhan
-password=vishnu@9941
